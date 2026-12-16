@@ -1,4 +1,5 @@
 -----DESCRIZIONE GIOCO-----
+
 Block Blast è un puzzle game basato sul posizionamento di blocchi colorati all'interno di una griglia.
 L'obiettivo del gioco è posizionare strategicamente i blocchi disponibili per completare righe e colonne,
 che verranno eliminate automaticamente una volta riempite completamente.
