@@ -9,38 +9,28 @@ Il progetto ha l'obiettivo di ricreare questo gioco, implementandone le principa
 con particolare attenzione all'esperienza di gioco, alla grafica e alla fluidità delle interazioni.
 
 -----ELENCO DEGLI OBBIETTIVI-----
-1. REALIZZAZIONE DELLA GRIGLIA
-   - Creare una griglia di gioco 10x10.
-   - Gestire le celle occupate e quelle libere.
-   - Visualizzare correttamente i blocchi posizionati.
 
-2. GESTIONE DEI BLOCCHI
-   - Generare casualmente i blocchi disponibili.
-   - Permettere al giocatore di selezionare e posizionare i blocchi.
-   - Impedire il posizionamento fuori dalla griglia o sopra altre celle occupate.
-
-3. SISTEMA DI ELIMINAZIONE
-   - Rilevare le righe e le colonne completate.
-   - Eliminare automaticamente le righe e le colonne complete.
-   - Aggiornare la griglia dopo ogni eliminazione.
-
-4. SISTEMA DI PUNTEGGIO
-   - Assegnare punti per ogni blocco posizionato.
-   - Assegnare punti aggiuntivi per righe e colonne eliminate.
-   - Tenere traccia del punteggio migliore.
-
-5. GESTIONE DELLA PARTITA
-   - Verificare quando non è più possibile posizionare i blocchi disponibili.
-   - Gestire la schermata di fine partita.
-   - Permettere di iniziare una nuova partita.
-  
-
-
-
-
-
-
-
+1. GRIGLIA
+   * Fare una griglia 8x8 con una matrice.
+   * Capire quali caselle sono libere e quali occupate.
+2. BLOCCHI
+   * Far uscire 3 blocchi a caso.
+   * Trascinarli con il mouse sulla griglia.
+   * Vedere dove va il blocco prima di lasciarlo.
+   * Non farli mettere fuori o sopra altri blocchi.
+3. ELIMINAZIONE
+   * Controllare se una riga o una colonna è piena.
+   * Se è piena, cancellarla.
+4. PUNTEGGIO
+   * Dare punti quando metto un blocco o cancello una linea.
+   * Aggiungere le combo.
+   * Salvare il record finché il gioco è aperto.
+5. FINE PARTITA
+   * Se i blocchi non ci stanno più, compare il game over.
+   * Si può ricominciare.
+6. GRAFICA E SUONI
+   * Fare una grafica carina con sfondo nero.
+   * Mettere i suoni dei blocchi e una musica di sottofondo.
 
 
 
